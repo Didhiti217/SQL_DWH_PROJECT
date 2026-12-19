@@ -18,10 +18,10 @@ Building a modern data warehouse using SQL Server, focusing on ETL processes, da
 ## Project Structure
 Will be updated as the project progresses.
 
-##License
+## License
 This project under the [MIT License]_(LICENSE)
 
-##About me
+## About me
 Hi there 
 I'm **DIDHITI""
 Building this DWH project
